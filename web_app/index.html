@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Date Time Checker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="desktop">
+    <section class="window" aria-labelledby="app-title">
+      <div class="title-bar">
+        <div class="title-left">
+          <span class="app-icon" aria-hidden="true"></span>
+          <span>Form1</span>
+        </div>
+        <button class="close-button" type="button" aria-label="Close">x</button>
+      </div>
+
+      <div class="content">
+        <header class="brand">
+          <img src="assets/fpt-university.svg" alt="FPT University">
+        </header>
+
+        <h1 id="app-title">Date Time Checker</h1>
+
+        <form id="date-form" class="checker-form" novalidate>
+          <label for="day">Day</label>
+          <input id="day" name="day" type="text" inputmode="numeric" autocomplete="off">
+
+          <label for="month">Month</label>
+          <input id="month" name="month" type="text" inputmode="numeric" autocomplete="off">
+
+          <label for="year">Year</label>
+          <input id="year" name="year" type="text" inputmode="numeric" autocomplete="off">
+
+          <div class="actions">
+            <button class="button button-clear" type="button" id="clear-button">Clear</button>
+            <button class="button button-check" type="submit">Check</button>
+          </div>
+        </form>
+
+        <p id="result" class="result" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

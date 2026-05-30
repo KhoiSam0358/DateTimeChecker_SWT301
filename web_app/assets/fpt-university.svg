@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="124" viewBox="0 0 420 124" role="img" aria-labelledby="title desc">
+  <title id="title">FPT University</title>
+  <desc id="desc">FPT University logo drawn for the Date Time Checker interface.</desc>
+  <rect width="420" height="124" fill="#fff"/>
+  <g transform="translate(8 7)">
+    <polygon points="16,69 56,0 94,0 55,69" fill="#123caa"/>
+    <polygon points="52,69 91,0 128,0 89,69" fill="#f26a21"/>
+    <polygon points="87,69 126,0 164,0 124,69" fill="#1caf4a"/>
+    <polygon points="25,50 47,12 84,12 62,50" fill="#fff"/>
+    <polygon points="68,50 89,12 118,12 97,50" fill="#fff"/>
+    <polygon points="105,50 126,12 154,12 133,50" fill="#fff"/>
+    <text x="31" y="46" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="43" font-style="italic" font-weight="900" fill="#123caa">F</text>
+    <text x="73" y="46" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="43" font-style="italic" font-weight="900" fill="#f26a21">P</text>
+    <text x="112" y="46" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="43" font-style="italic" font-weight="900" fill="#1caf4a">T</text>
+    <text x="160" y="48" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="35" font-style="italic" font-weight="900" fill="#2347a8">UNIVERSITY</text>
+    <text x="402" y="9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#2347a8">R</text>
+    <text x="2" y="101" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" letter-spacing="2.2" fill="#2347a8">DREAM OF INNOVATION</text>
+  </g>
+</svg>
